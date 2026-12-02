@@ -19,10 +19,14 @@
 - Squishies
   - Squishmallow squishy purchased by Wifey
 - Flare pants
+  - wifey
 - cute skirts
+  - wifey
 - long shirts
 - long sweatshirts
+  - wifey
 - non creepy babydoll
+  - wifey
 - nail glue
-
+  - wifey
 
