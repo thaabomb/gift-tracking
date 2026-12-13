@@ -3,6 +3,12 @@
 - Cohen
 - Truett
 
+# Birthday 2027
+- slip-n-slide
+- mermaid tail
+- squishies
+- sephora gift card
+
 # Christmas 2026
 - a big box of snacks
   - Purchased by MIL
